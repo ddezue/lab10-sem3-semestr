@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup>
+<OutputType>WinExe</OutputType>
+<TargetFramework>net10.0-windows</TargetFramework>
+<UseWindowsForms>true</UseWindowsForms>
+<ImplicitUsings>enable</ImplicitUsings>
+<Nullable>annotations</Nullable>
+<StartupObject>Semester</StartupObject>
+</PropertyGroup>
+<ItemGroup>
+<PackageReference Include="ClosedXML" Version="0.105.1"/>
+<PackageReference Include="ScottPlot.WinForms" Version="5.1.59"/>
+<PackageReference Include="DocumentFormat.OpenXml" Version="3.1.1"/>
+</ItemGroup>
+</Project>
